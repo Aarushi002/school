@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Dashboard | School Management System</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">N</div>
+        <div><h2>School ERP</h2><span>Management System</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-section">Main</div>
+        <button class="nav-item active" data-module="dashboard"><span class="icon">📊</span> Dashboard</button>
+
+        <div class="nav-section">Academic</div>
+        <button class="nav-item" data-module="students"><span class="icon">👨‍🎓</span> Students</button>
+        <button class="nav-item" data-module="parents"><span class="icon">👨‍👩‍👧</span> Parents</button>
+        <button class="nav-item" data-module="staff"><span class="icon">👨‍🏫</span> Staff / Teachers</button>
+        <button class="nav-item" data-module="classes"><span class="icon">🏫</span> Classes & Sections</button>
+        <button class="nav-item" data-module="subjects"><span class="icon">📚</span> Subjects</button>
+        <button class="nav-item" data-module="timetable"><span class="icon">📅</span> Timetable</button>
+        <button class="nav-item" data-module="attendance"><span class="icon">✅</span> Attendance</button>
+        <button class="nav-item" data-module="exams"><span class="icon">📝</span> Exams</button>
+        <button class="nav-item" data-module="homework"><span class="icon">📋</span> Homework</button>
+
+        <div class="nav-section">Administration</div>
+        <button class="nav-item" data-module="inquiries"><span class="icon">📩</span> Admissions / Inquiries</button>
+        <button class="nav-item" data-module="fees"><span class="icon">💰</span> Fee Management</button>
+        <button class="nav-item" data-module="notices"><span class="icon">📢</span> Notices</button>
+        <button class="nav-item" data-module="documents"><span class="icon">📄</span> Documents</button>
+
+        <div class="nav-section">System</div>
+        <button class="nav-item" data-module="reports"><span class="icon">📈</span> Reports</button>
+        <button class="nav-item" data-module="users"><span class="icon">🔐</span> Users & Roles</button>
+        <button class="nav-item" data-module="website"><span class="icon">🌐</span> Website CMS</button>
+      </nav>
+    </aside>
+
+    <div class="main-content">
+      <header class="admin-header">
+        <div style="display:flex;align-items:center;gap:15px">
+          <button class="sidebar-toggle">☰</button>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="header-actions">
+          <div class="btn-group">
+            <button class="btn btn-outline btn-sm" id="exportBtn">⬇ Export</button>
+            <button class="btn btn-outline btn-sm" id="importBtn">⬆ Import</button>
+            <input type="file" id="importFile" accept=".json" style="display:none">
+            <button class="btn btn-outline btn-sm" id="resetBtn">↺ Reset</button>
+            <a href="index.html" class="btn btn-outline btn-sm" target="_blank">🌐 Website</a>
+          </div>
+          <div class="user-info">
+            <div class="user-avatar" id="userAvatar">A</div>
+            <div><strong id="userName">Admin</strong><br><small id="userRole" style="color:#718096">admin</small></div>
+            <button class="btn btn-danger btn-sm" id="logoutBtn">Logout</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="content-area">
+        <!-- Dashboard -->
+        <div id="module-dashboard" class="module-section active">
+          <div class="stats-grid">
+            <div class="stat-card"><div class="stat-icon blue">👨‍🎓</div><div class="stat-info"><h3 id="statStudents">0</h3><p>Total Students</p></div></div>
+            <div class="stat-card"><div class="stat-icon green">👨‍🏫</div><div class="stat-info"><h3 id="statTeachers">0</h3><p>Teachers</p></div></div>
+            <div class="stat-card"><div class="stat-icon gold">📩</div><div class="stat-info"><h3 id="statInquiries">0</h3><p>New Inquiries</p></div></div>
+            <div class="stat-card"><div class="stat-icon red">💰</div><div class="stat-info"><h3 id="statFees">0</h3><p>Pending Fees</p></div></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:25px">
+            <div class="panel">
+              <div class="panel-header"><h2>Recent Inquiries</h2><button class="btn btn-outline btn-sm" onclick="switchModule('inquiries')">View All</button></div>
+              <div class="panel-body"><table class="data-table"><thead><tr><th>Name</th><th>Grade</th><th>Date</th><th>Status</th></tr></thead><tbody id="recentInquiries"></tbody></table></div>
+            </div>
+            <div class="panel">
+              <div class="panel-header"><h2>Recent Notices</h2><button class="btn btn-outline btn-sm" onclick="switchModule('notices')">View All</button></div>
+              <div class="panel-body"><table class="data-table"><thead><tr><th>Title</th><th>Category</th><th>Date</th></tr></thead><tbody id="recentNotices"></tbody></table></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CRUD Modules -->
+        <div id="module-students" class="module-section"><div class="panel"><div class="panel-header"><h2>Student Management</h2></div><div class="panel-body" id="crud-students"></div></div></div>
+        <div id="module-parents" class="module-section"><div class="panel"><div class="panel-header"><h2>Parent Records</h2></div><div class="panel-body" id="crud-parents"></div></div></div>
+        <div id="module-staff" class="module-section"><div class="panel"><div class="panel-header"><h2>Staff / Teacher Management</h2></div><div class="panel-body" id="crud-teachers"></div></div></div>
+        <div id="module-inquiries" class="module-section"><div class="panel"><div class="panel-header"><h2>Admissions / Inquiries</h2></div><div class="panel-body" id="crud-inquiries"></div></div></div>
+        <div id="module-fees" class="module-section"><div class="panel"><div class="panel-header"><h2>Fee Management</h2></div><div class="panel-body" id="crud-fees"></div></div></div>
+        <div id="module-attendance" class="module-section"><div class="panel"><div class="panel-header"><h2>Attendance</h2></div><div class="panel-body" id="crud-attendance"></div></div></div>
+        <div id="module-timetable" class="module-section"><div class="panel"><div class="panel-header"><h2>Timetable</h2></div><div class="panel-body" id="crud-timetable"></div></div></div>
+        <div id="module-classes" class="module-section"><div class="panel"><div class="panel-header"><h2>Class & Section Management</h2></div><div class="panel-body" id="crud-classes"></div></div></div>
+        <div id="module-subjects" class="module-section"><div class="panel"><div class="panel-header"><h2>Subjects</h2></div><div class="panel-body" id="crud-subjects"></div></div></div>
+        <div id="module-exams" class="module-section"><div class="panel"><div class="panel-header"><h2>Exams / Assessments</h2></div><div class="panel-body" id="crud-exams"></div></div></div>
+        <div id="module-homework" class="module-section"><div class="panel"><div class="panel-header"><h2>Homework / Assignments</h2></div><div class="panel-body" id="crud-homework"></div></div></div>
+        <div id="module-notices" class="module-section"><div class="panel"><div class="panel-header"><h2>Notices & Events</h2></div><div class="panel-body" id="noticesModuleContent"></div></div></div>
+        <div id="module-documents" class="module-section"><div class="panel"><div class="panel-header"><h2>Documents</h2></div><div class="panel-body" id="crud-documents"></div></div></div>
+        <div id="module-users" class="module-section"><div class="panel"><div class="panel-header"><h2>User Roles & Permissions</h2></div><div class="panel-body" id="crud-users"></div></div></div>
+
+        <!-- Reports -->
+        <div id="module-reports" class="module-section">
+          <div class="panel"><div class="panel-header"><h2>Reports</h2></div><div class="panel-body" id="reportsContent"></div></div>
+        </div>
+
+        <!-- Website CMS -->
+        <div id="module-website" class="module-section">
+          <div class="panel"><div class="panel-header"><h2>Website Content Management</h2></div><div class="panel-body" id="cmsContent"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-header"><h3 id="modalTitle">Edit</h3><button class="modal-close" onclick="closeModal()">✕</button></div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer" id="modalFooter"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

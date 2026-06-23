@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartKidz Public School - Quality education empowering young minds in Gurugram, India.">
+  <meta name="keywords" content="school, public school, Gurugram, India, education, admissions, SmartKidz">
+  <meta name="author" content="SmartKidz Public School">
+  <title>SmartKidz Public School | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container">
+      <div>📞 <span data-phone></span> &nbsp;|&nbsp; ✉️ <span data-email></span></div>
+      <div class="top-bar-controls">
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+        <button class="lang-toggle" aria-label="Toggle language">हिंदी</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">S</div>
+        <div class="logo-text">
+          <h1 data-school-name>SmartKidz Public School</h1>
+          <span data-tagline>Empowering Young Minds Through Education</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="fees.html">Fees</a></li>
+        <li><a href="staff.html">Staff</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="documents.html">Documents</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin-login.html" class="nav-cta">Admin</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h2 data-hero-title>Education Is the Most <span>Powerful Weapon</span></h2>
+        <p data-hero-subtitle>Empowering every child to learn, grow, and build a brighter future through the transformative power of education.</p>
+        <div class="hero-buttons">
+          <a href="admissions.html" class="btn btn-primary">Apply Now →</a>
+          <a href="about.html" class="btn btn-outline">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-stats">
+          <div class="hero-stat"><div class="number" data-stat-students>850+</div><div class="label">Students</div></div>
+          <div class="hero-stat"><div class="number" data-stat-teachers>65+</div><div class="label">Teachers</div></div>
+          <div class="hero-stat"><div class="number" data-stat-years>28+</div><div class="label">Years</div></div>
+          <div class="hero-stat"><div class="number" data-stat-awards>15+</div><div class="label">Awards</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-light" style="padding:15px 0">
+    <div class="container text-center" style="font-size:0.9rem;color:#4a5568">
+      <div data-notice-ticker>Loading announcements...</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us</h2>
+        <p>Discover what makes SmartKidz Public School the preferred choice for families who value the power of education</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">🎓</div>
+          <h3>Quality Education</h3>
+          <p>International curriculum with experienced faculty dedicated to student success.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📖</div>
+          <h3>Lifelong Learning</h3>
+          <p>We nurture a love for learning that stays with students far beyond the classroom.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🔬</div>
+          <h3>Modern Facilities</h3>
+          <p>State-of-the-art labs, library, sports facilities, and technology-enabled classrooms.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌍</div>
+          <h3>Global Perspective</h3>
+          <p>Preparing students to thrive in a diverse, interconnected world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Latest News & Events</h2>
+        <p>Stay updated with the latest happenings at our school</p>
+      </div>
+      <div class="card-grid" data-home-news></div>
+      <div class="text-center mt-20">
+        <a href="news.html" class="btn btn-secondary">View All News →</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <h2>Quick Inquiry</h2>
+        <p>Interested in enrolling your child? Send us a message and we'll get back to you.</p>
+      </div>
+      <div style="max-width:600px;margin:0 auto">
+        <div id="formAlert" class="alert alert-success" style="display:none"></div>
+        <form id="inquiryForm">
+          <div class="form-row">
+            <div class="form-group"><label>Parent Name *</label><input class="form-control" name="name" required></div>
+            <div class="form-group"><label>Email *</label><input class="form-control" type="email" name="email" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Phone *</label><input class="form-control" name="phone" required></div>
+            <div class="form-group"><label>Child's Name</label><input class="form-control" name="childName"></div>
+          </div>
+          <div class="form-group">
+            <label>Grade Applying For</label>
+            <select class="form-control" name="grade">
+              <option>KG</option><option>Grade 1</option><option>Grade 2</option><option>Grade 3</option>
+              <option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea class="form-control" name="message" placeholder="Tell us about your inquiry..."></textarea></div>
+          <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 data-school-name>SmartKidz Public School</h3>
+          <p data-tagline>Excellence in Education Since 1998</p>
+          <p style="margin-top:15px" data-address></p>
+          <div class="social-links">
+            <a href="#" data-facebook title="Facebook">f</a>
+            <a href="#" data-twitter title="Twitter">𝕏</a>
+            <a href="#" data-instagram title="Instagram">📷</a>
+            <a href="#" data-youtube title="YouTube">▶</a>
+          </div>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="fees.html">Fee Structure</a></li>
+            <li><a href="staff.html">Our Staff</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Resources</h3>
+          <ul class="footer-links">
+            <li><a href="news.html">News & Events</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="documents.html">Downloads</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-links">
+            <li>📞 <span data-phone></span></li>
+            <li>✉️ <span data-email></span></li>
+            <li><a href="contact.html">Contact Form →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span data-school-name>SmartKidz Public School</span>. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-btn" title="Chat on WhatsApp" target="_blank">💬</a>
+  <button class="chatbot-toggle" title="School Assistant">🤖</button>
+  <div class="chatbot-window">
+    <div class="chatbot-header"><h4>🎓 School Assistant</h4><button class="chatbot-close">✕</button></div>
+    <div class="chatbot-messages"></div>
+    <div class="chat-suggestions">
+      <span class="chat-suggestion">Admission process?</span>
+      <span class="chat-suggestion">Fee structure?</span>
+      <span class="chat-suggestion">School timings?</span>
+      <span class="chat-suggestion">Transport available?</span>
+    </div>
+    <div class="chatbot-input"><input type="text" placeholder="Ask a question..."><button>➤</button></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

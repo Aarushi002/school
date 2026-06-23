@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admissions at SmartKidz Public School - Apply online, admission process, and requirements.">
+  <title>Admissions | SmartKidz Public School</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-bar"><div class="container"><div>📞 <span data-phone></span> &nbsp;|&nbsp; ✉️ <span data-email></span></div><div class="top-bar-controls"><button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button><button class="lang-toggle" aria-label="Toggle language">हिंदी</button></div></div></div>
+  <header class="header"><div class="container"><a href="index.html" class="logo"><div class="logo-icon">S</div><div class="logo-text"><h1 data-school-name>SmartKidz Public School</h1><span data-tagline></span></div></a><button class="nav-toggle">☰</button><ul class="nav-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="fees.html">Fees</a></li><li><a href="staff.html">Staff</a></li><li><a href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="documents.html">Documents</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="admin-login.html" class="nav-cta">Admin</a></li></ul></div></header>
+
+  <div class="page-header"><div class="container"><h1>Admissions</h1><p>Join our community of learners — applications are now open</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Admissions</span></div></div></div>
+
+  <section>
+    <div class="container">
+      <div class="section-header"><h2>Admission Process</h2><p>Follow these simple steps to enroll your child</p></div>
+      <div class="steps-grid" data-admission-steps></div>
+    </div>
+  </section>
+
+  <section class="bg-light">
+    <div class="container">
+      <div class="section-header"><h2>Admission Requirements</h2></div>
+      <div class="card-grid">
+        <div class="card"><div class="card-body"><h3>📋 Documents Required</h3><ul style="color:#718096;font-size:0.9rem;padding-left:20px;margin-top:10px"><li>Birth certificate (copy)</li><li>Previous school records</li><li>Passport copy (student & parent)</li><li>Immunization records</li><li>4 passport-size photographs</li></ul></div></div>
+        <div class="card"><div class="card-body"><h3>📝 Age Criteria</h3><ul style="color:#718096;font-size:0.9rem;padding-left:20px;margin-top:10px"><li>KG: 4 years by September 1</li><li>Grade 1: 5 years by September 1</li><li>Transfer students: Based on assessment</li><li>All grades: Subject to availability</li></ul></div></div>
+        <div class="card"><div class="card-body"><h3>💰 Fee Information</h3><p style="color:#718096;font-size:0.9rem;margin-top:10px">Registration fee and first term tuition due upon enrollment. View our <a href="fees.html">complete fee structure</a> for details. Sibling discounts available.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-header"><h2>Apply Now</h2><p>Fill out the form below and our admissions team will contact you</p></div>
+      <div style="max-width:600px;margin:0 auto">
+        <div id="formAlert" class="alert alert-success" style="display:none"></div>
+        <form id="inquiryForm">
+          <div class="form-row"><div class="form-group"><label>Parent Name *</label><input class="form-control" name="name" required></div><div class="form-group"><label>Email *</label><input class="form-control" type="email" name="email" required></div></div>
+          <div class="form-row"><div class="form-group"><label>Phone *</label><input class="form-control" name="phone" required></div><div class="form-group"><label>Child's Name *</label><input class="form-control" name="childName" required></div></div>
+          <div class="form-group"><label>Grade Applying For *</label><select class="form-control" name="grade" required><option>KG</option><option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option></select></div>
+          <div class="form-group"><label>Message</label><textarea class="form-control" name="message" placeholder="Any additional information..."></textarea></div>
+          <button type="submit" class="btn btn-primary">Submit Application Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-grid"><div><h3 data-school-name></h3><p data-address></p></div><div><h3>Quick Links</h3><ul class="footer-links"><li><a href="fees.html">Fee Structure</a></li><li><a href="documents.html">Download Forms</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div><h3>Contact</h3><ul class="footer-links"><li>📞 <span data-phone></span></li><li>✉️ <span data-email></span></li></ul></div><div><h3>Resources</h3><ul class="footer-links"><li><a href="news.html">News</a></li><li><a href="gallery.html">Gallery</a></li></ul></div></div><div class="footer-bottom"><p>&copy; 2026 <span data-school-name></span>. All rights reserved.</p></div></div></footer>
+  <a href="#" class="whatsapp-btn" target="_blank">💬</a>
+  <button class="chatbot-toggle">🤖</button>
+  <div class="chatbot-window"><div class="chatbot-header"><h4>🎓 School Assistant</h4><button class="chatbot-close">✕</button></div><div class="chatbot-messages"></div><div class="chat-suggestions"><span class="chat-suggestion">Admission process?</span><span class="chat-suggestion">Documents needed?</span></div><div class="chatbot-input"><input type="text" placeholder="Ask a question..."><button>➤</button></div></div>
+  <script src="js/data.js"></script><script src="js/main.js"></script>
+</body>
+</html>
